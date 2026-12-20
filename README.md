@@ -1,4 +1,4 @@
-# Bayu Urip Pandiangan
+# Bayu Pandiangan
 
 *Web developer · Indonesia*
 
